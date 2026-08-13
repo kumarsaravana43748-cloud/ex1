@@ -1,0 +1,17 @@
+body{font-family:Arial,sans-serif;margin:0;background:#f0f6f5;color:#1b3a36}
+header{background:#155e56;color:#fff;padding:14px 30px}
+header h1{margin:0}
+nav{background:#0e433d;padding:10px 30px}
+nav a{color:#e6f4f1;text-decoration:none;margin-right:20px;font-weight:bold}
+nav a:hover{text-decoration:underline}
+main{padding:25px 40px;max-width:1000px;margin:auto}
+footer{background:#0e433d;color:#cfe6e0;text-align:center;padding:12px;margin-top:30px}
+table{border-collapse:collapse;width:100%;margin:15px 0}
+th,td{border:1px solid #9cc5bf;padding:8px 10px;text-align:left}
+th{background:#155e56;color:#fff}
+tr:nth-child(even){background:#e3f1ee}
+img{border-radius:8px}
+form label{display:block;margin-top:10px;font-weight:bold}
+form input,form select,form textarea{padding:6px;width:250px;margin-top:4px}
+input[type=submit]{background:#155e56;color:#fff;border:none;padding:8px 16px;margin-top:15px;cursor:pointer;width:auto}
+input[type=submit]:hover{background:#0e433d}

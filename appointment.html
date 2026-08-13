@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head><title>Book Appointment - MediCare Hospital</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>MediCare Hospital Management System</h1></header>
+<nav>
+<a href="index.html">Home</a><a href="about.html">About Us</a><a href="doctors.html">Doctors</a>
+<a href="services.html">Services</a><a href="appointment.html">Book Appointment</a><a href="contact.html">Contact</a>
+</nav>
+<main>
+<h2>Book an Appointment</h2>
+<p>Fill in the form below and our reception team will confirm your slot by phone or email.</p>
+<form action="#" method="get">
+<label for="pname">Full Name</label>
+<input type="text" id="pname" name="pname" required placeholder="Enter your name">
+<label for="pemail">Email</label>
+<input type="email" id="pemail" name="pemail" required placeholder="you@example.com">
+<label for="pphone">Phone Number</label>
+<input type="tel" id="pphone" name="pphone" pattern="[0-9]{10}" placeholder="10 digit number" required>
+<label for="pdate">Preferred Date</label>
+<input type="date" id="pdate" name="pdate" required>
+<label for="dept">Department</label>
+<select id="dept" name="dept">
+<option>Cardiology</option>
+<option>Pediatrics</option>
+<option>Orthopedics</option>
+<option>Dermatology</option>
+<option>Neurology</option>
+</select>
+<label>Gender</label>
+<input type="radio" id="male" name="gender" value="Male" checked><label for="male" style="display:inline;font-weight:normal">Male</label>
+<input type="radio" id="female" name="gender" value="Female"><label for="female" style="display:inline;font-weight:normal">Female</label>
+<label>Visit Type</label>
+<input type="checkbox" id="firstvisit" name="firstvisit"><label for="firstvisit" style="display:inline;font-weight:normal">This is my first visit</label>
+<label for="notes">Reason for Visit</label>
+<textarea id="notes" name="notes" rows="4" placeholder="Briefly describe your symptoms"></textarea>
+<input type="submit" value="Book Appointment">
+<input type="reset" value="Clear Form" style="background:#999;margin-left:10px">
+</form>
+</main>
+<footer>&copy; 2026 MediCare Hospital. All rights reserved.</footer>
+</body>
+</html>
